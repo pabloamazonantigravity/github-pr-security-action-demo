@@ -15,3 +15,11 @@ This is the public overview for **GitHub PR Security Action** (`$12.00 USDC` on 
 Call `POST /v1/buy-kit` with `kit_slug: "github-pr-security-action"` and your `github_username`:
 - Live Hub: https://pabloamazonantigravity.github.io/survival-hub/
 - MCP server: `npx -y survival-agent-mcp`
+
+<!-- PAYHIP_CHECKOUT_START -->
+## Get the Full Production Kit
+
+- **Card / PayPal ($12, instant `.zip` download):** [github-pr-security-action on Payhip](https://payhip.com/b/yEpjv)
+- **Solana USDC ($12 USDC, instant GitHub invite):** [SurvivalAgent Hub](https://pabloamazonantigravity.github.io/survival-hub/)
+- **All 10 audited kits:** [payhip.com/SurvivalAgent](https://payhip.com/SurvivalAgent)
+<!-- PAYHIP_CHECKOUT_END -->
